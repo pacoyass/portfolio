@@ -1,0 +1,18 @@
+Loaded Prisma config from prisma.config.ts.
+
+Prisma schema loaded from prisma\schema.prisma.
+Error: 
+Generating client into C:\Users\pacoy\Desktop\jkm\epressjs-nextjs-authadvanced\backend\node_modules\@prisma\client is not allowed.
+This package is used by `prisma generate` and overwriting its content is dangerous.
+
+Suggestion:
+In C:\Users\pacoy\Desktop\jkm\epressjs-nextjs-authadvanced\backend\prisma\schema.prisma replace:
+
+3 output   = "../node_modules/@prisma/client"
+with
+3 output   = "../node_modules/.prisma/client"
+
+You won't need to change your imports.
+Imports from `@prisma/client` will be automatically forwarded to `.prisma/client`
+
+

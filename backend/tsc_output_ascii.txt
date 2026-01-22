@@ -1,0 +1,1 @@
+src/modules/auth/services/auth.service.ts(2,104): error TS2440: Import declaration conflicts with local declaration of 'hashToken'.

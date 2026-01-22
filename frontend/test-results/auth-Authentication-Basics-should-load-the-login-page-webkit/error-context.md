@@ -1,0 +1,50 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - img [ref=e8]
+        - heading "Secure Entry" [level=1] [ref=e11]
+        - paragraph [ref=e12]: Authorized access only
+      - generic [ref=e13]:
+        - generic [ref=e14]:
+          - generic [ref=e15]: Email Address
+          - generic [ref=e16]:
+            - img [ref=e17]
+            - textbox "Email Address" [ref=e20]:
+              - /placeholder: johndoe@example.com
+        - generic [ref=e21]:
+          - generic [ref=e22]:
+            - generic [ref=e23]: Password
+            - link "Reset forgotten?" [ref=e24]:
+              - /url: /auth/forgot-password
+          - generic [ref=e25]:
+            - img [ref=e26]
+            - textbox "Password" [ref=e29]:
+              - /placeholder: ••••••••
+        - generic [ref=e30]:
+          - button "Sign In Securely" [ref=e31]:
+            - img
+            - text: Sign In Securely
+          - button "Login with Passkey" [ref=e32]:
+            - img
+            - text: Login with Passkey
+        - generic [ref=e37]: Or
+        - generic [ref=e40]:
+          - button "Sign in with Google. Opens in new tab" [ref=e42] [cursor=pointer]:
+            - generic [ref=e44]:
+              - img [ref=e47]
+              - generic [ref=e54]: Sign in with Google
+          - generic:
+            - iframe
+            - button "Sign in with Google. Opens in new tab"
+      - generic [ref=e55]:
+        - text: New to the system?
+        - link "Create Credentials" [ref=e56]:
+          - /url: /signup
+  - button "Open Next.js Dev Tools" [ref=e62] [cursor=pointer]:
+    - img [ref=e63]
+  - alert [ref=e68]
+```

@@ -1,0 +1,54 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - img [ref=e8]
+        - heading "Secure Entry" [level=1] [ref=e11]
+        - paragraph [ref=e12]: Authorized access only
+      - alert [ref=e13]:
+        - generic [ref=e14]: Invalid credentials
+      - generic [ref=e15]:
+        - generic [ref=e16]:
+          - generic [ref=e17]: Email Address
+          - generic [ref=e18]:
+            - img [ref=e19]
+            - textbox "Email Address" [ref=e22]:
+              - /placeholder: johndoe@example.com
+              - text: invalid@example.com
+        - generic [ref=e23]:
+          - generic [ref=e24]:
+            - generic [ref=e25]: Password
+            - link "Reset forgotten?" [ref=e26] [cursor=pointer]:
+              - /url: /auth/forgot-password
+          - generic [ref=e27]:
+            - img [ref=e28]
+            - textbox "Password" [ref=e31]:
+              - /placeholder: ••••••••
+              - text: wrongpassword
+        - generic [ref=e32]:
+          - button "Sign In Securely" [ref=e33]:
+            - img
+            - text: Sign In Securely
+          - button "Login with Passkey" [ref=e34]:
+            - img
+            - text: Login with Passkey
+        - generic [ref=e39]: Or
+        - generic [ref=e42]:
+          - button "Se connecter avec Google. S'ouvre dans un nouvel onglet." [ref=e44] [cursor=pointer]:
+            - generic [ref=e46]:
+              - img [ref=e49]
+              - generic [ref=e55]: Se connecter avec Google
+          - generic:
+            - iframe
+            - button "Se connecter avec Google. S'ouvre dans un nouvel onglet."
+      - generic [ref=e56]:
+        - text: New to the system?
+        - link "Create Credentials" [ref=e57] [cursor=pointer]:
+          - /url: /signup
+  - button "Open Next.js Dev Tools" [ref=e63] [cursor=pointer]:
+    - img [ref=e64]
+  - alert [ref=e68]
+```
