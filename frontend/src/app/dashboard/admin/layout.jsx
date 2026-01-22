@@ -4,11 +4,7 @@ import { LayoutDashboard, Users, ShieldAlert, FileText, ChevronLeft } from "luci
 import Link from "next/link";
 import { Button } from "@/components/ui/Button";
 
-export default async function AdminLayout({
-    children,
-}: {
-    children,
-}) {
+export default async function AdminLayout({ children }) {
     const session = await verifySession();
     if (!session.isAuth) {
         redirect("/login");

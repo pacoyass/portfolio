@@ -4,9 +4,7 @@ import { Button } from "@/components/ui/Button";
 import { ChevronLeft, ChevronRight, Activity, Terminal } from "lucide-react";
 import Link from "next/link";
 
-export default async function AdminAuditPage(props: {
-    searchParams;
-}) {
+export default async function AdminAuditPage(props) {
     const searchParams = await props.searchParams;
     const page = parseInt(searchParams.page || "1");
 

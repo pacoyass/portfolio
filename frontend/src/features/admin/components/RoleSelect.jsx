@@ -5,13 +5,10 @@ import { Button } from "@/components/ui/Button";
 import { Shield, Loader2, Check, X } from "lucide-react";
 import { useRouter } from "next/navigation";
 
-[];
-}
-
 export function RoleSelect({ userId, currentRole, availableRoles }) {
     const [role, setRole] = useState(currentRole);
     const [isUpdating, setIsUpdating] = useState(false);
-    const [status, setStatus] = useState < "idle" | "success" | "error" > ("idle");
+    const [status, setStatus] = useState("idle");
     const router = useRouter();
 
     const handleUpdate = async (newRole) => {

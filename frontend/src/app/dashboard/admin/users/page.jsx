@@ -5,9 +5,7 @@ import { Button } from "@/components/ui/Button";
 import { ChevronLeft, ChevronRight, Search, ShieldCheck } from "lucide-react";
 import Link from "next/link";
 
-export default async function AdminUsersPage(props: {
-    searchParams;
-}) {
+export default async function AdminUsersPage(props) {
     const searchParams = await props.searchParams;
     const page = parseInt(searchParams.page || "1");
     const search = searchParams.search || "";

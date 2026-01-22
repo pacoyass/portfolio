@@ -3,9 +3,9 @@ import { cookies, headers } from "next/headers";
 import { cache } from "react";
 import { verifySession } from "../auth/dal";
 import {
-    type AdminAuditLogDTO,
-    type AdminRoleDTO,
-    type AdminUserDTO,
+    AdminAuditLogDTO,
+    AdminRoleDTO,
+    AdminUserDTO,
     mapToAdminAuditLogDTO,
     mapToAdminRoleDTO,
     mapToAdminUserDTO,
